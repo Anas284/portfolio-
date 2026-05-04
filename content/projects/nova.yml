@@ -1,0 +1,6 @@
+title: Nova Tasks – To-Do Application
+description: Built a modern task management (To-Do) web application called Nova Tasks, designed to help users efficiently create, manage, and track daily tasks. Focused on simplicity, usability, and a clean mobile-first interface.
+image: /hero/nova.jpeg
+url: "https://nova-tasks-ten.vercel.app/"
+tags: ["Full Stack", "Vue.js", "Nuxt.js", "Responsive UI", "UI Design"]
+date: "2025"

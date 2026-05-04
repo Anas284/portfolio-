@@ -1,0 +1,120 @@
+seo:
+  title: "Anas waheed - Full Stack Developer"
+  description: "Welcome to my portfolio! I'm Anas waheed, a full stack developer based in Boston. I specialize in creating robust and scalable web applications."
+title: "Hey, I'm Anas waheed Full Stack Developer"
+description: "I am a skilled full-stack developer with expertise in building scalable web applications. I specialize in crafting seamless frontend experiences and robust backend solutions for modern projects."
+hero:
+  links:
+    - label: "contact me"
+      to: "https://wa.me/923190287284"
+      color: "neutral"
+  images:
+    - src: /hero/anas.jpeg
+      alt: Random Image 1
+    - src: /hero/random-2.avif
+      alt: Random Image 2
+    - src: /hero/random-3.avif
+      alt: Random Image 3
+    - src: /hero/random-4.avif
+      alt: Random Image 4
+    - src: /hero/random-5.avif
+      alt: Random Image 5
+    - src: /hero/random-6.avif
+      alt: Random Image 6
+    - src: /hero/random-7.avif
+      alt: Random Image 7
+    - src: /hero/random-8.avif
+      alt: Random Image 8
+    - src: /hero/random-9.avif
+      alt: Random Image 9
+about:
+  title: "About Me"
+  description: |
+      I am Anas waheed, a passionate Full Stack Developer with hands-on experience in designing and developing fully functional web applications. I have successfully built three complete websites from scratch, integrating both frontend and backend with seamless functionality. On the frontend, I specialize in HTML, CSS, JavaScript, Vue.js, and Nuxt.js, creating responsive, user-friendly, and modern interfaces. On the backend, I have strong expertise in Python, Django, and REST APIs, enabling me to develop scalable architectures and secure data-driven solutions. With a proven track record of delivering end-to-end projects, I focus on writing clean, maintainable code and ensuring smooth user experiences. My portfolio reflects my ability to transform ideas into robust digital products that meet client needs and industry standards.
+experience:
+  title: Work Experience
+  items:
+    - position: "Self Employed"
+      date: "2025 - Present"
+      company:
+        name: Nuxt
+        logo: "i-simple-icons-nuxtdotjs"
+        url: "https://nuxt.com"
+        color: "#00DC82"
+    - position: "Frontend Developer"
+      date: "2024 - 6 Months"
+      company:
+        name: Ecommerce
+
+        name: Nuxt
+        logo: "i-simple-icons-nuxtdotjs"
+        color: "#FF6363"
+    - position: "Backend Developer"
+      date: "2024 - 6 Months"
+      company:
+        name: Nuxt
+        logo: "i-simple-icons-nuxtdotjs"
+        url: "https://nuxt.com"
+        color: "#5E6AD2"
+testimonials:
+  - quote: "Anas Waheed’s approach to full-stack development completely transformed our product. He has a rare ability to balance beautiful design with powerful functionality. The redesign not only improved the overall look and performance, but it also reduced our customer support tickets by 40% and increased conversion rates across all key metrics."
+    author:
+      name: 'Sarah Chen'
+      description: 'Product Director at Bloom Finance'
+      avatar:
+        src: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
+        srcset: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
+  - quote: "Working with Anas Waheed was the best decision we made for our startup. He didn't just deliver designs—he challenged our assumptions, conducted thorough user research, and created an experience that truly resonated with our audience. His technical knowledge of front-end development meant the handoff to our engineering team was seamless."
+    author:
+      name: 'Michael Rodriguez'
+      description: 'Co-founder of Wavelength Music'
+      avatar:
+        src: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
+        srcset: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
+  - quote: "Anas Waheed stands out in his ability to translate complex sustainability data into intuitive interfaces. His work on EcoTrack wasn't just visually stunning—it fundamentally changed how our users interact with environmental information. He approaches each problem with both creativity and analytical rigor, which is exactly what we needed."
+    author:
+      name: 'Dr. Aisha Johnson'
+      description: 'Chief Innovation Officer at GreenTech Solutions'
+      avatar:
+        src: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
+        srcset: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
+blog:
+  title: "Latest Articles"
+  description: "Some of my recent thoughts"
+faq:
+  title: Frequently Asked Questions
+  description: Answers to common questions about my process and services.
+  categories:
+    - title: Services & Process
+      questions:
+        - label: What services do you offer?
+          content: |
+           Services I Offer,Full Stack Web Development – End-to-end development of complete websites with both frontend and backend.Frontend Development – Responsive, modern, and interactive interfaces using HTML, CSS, JavaScript, Vue.js, and Nuxt.js.Backend Development – Secure and scalable server-side applications with Python, Django, and REST APIs.API Development & Integration – Building and integrating REST APIs for smooth communication between systems.Database Design & Management – Structuring and managing efficient databases for web applications.Bug Fixing & Optimization – Debugging, performance improvements, and ensuring smooth functionality.Deployment & Maintenance – Setting up applications on servers and providing ongoing support.
+        - label: What is your design process like?
+          content: |
+           My Design ProcessUnderstanding Requirements – I start by gathering client needs, project goals, and target audience insights.Planning & Wireframing – I create a clear roadmap with wireframes or mockups to visualize the structure and flow.Frontend Design & Development – I build responsive and user-friendly interfaces using HTML, CSS, JavaScript, Vue.js, and Nuxt.js.Backend Development – I develop secure and scalable server-side logic with Python, Django, and REST APIs.Integration & Testing – I connect frontend and backend, test functionality, fix bugs, and ensure smooth performance.Deployment – I deploy the project to a live environment and configure hosting, domains, and databases.Maintenance & Support – I provide updates, performance optimization, and long-term support.
+        - label: Do you work with startups?
+          content: |
+           Absolutely! I enjoy working with startups to help shape their product vision and create user-friendly interfaces from the ground up. I can adapt my process to fit the fast-paced startup environment.
+    - title: Pricing & Timelines
+      questions:
+        - label: How much does a project typically cost?
+          content: |
+           The cost of a project depends on its scope, features, and complexity (e.g., a simple landing page vs. a full e-commerce platform).Basic Website (Portfolio / Landing Page): Starting from PKR 15,000 – 25,000Business Website (5–10 pages, contact forms, CMS): PKR 30,000 – 60,000E-Commerce Website (Products, Cart, Payments, Admin Panel): PKR 70,000+Custom Web Applications (Dashboards, Multi-vendor, APIs): PKR 100,000+I always discuss the requirements first and then provide a custom quote tailored to the project.
+        - label: What are your payment terms?
+          content: |
+           I work on a milestone-based payment system to ensure clarity and trust for both sides:50% upfront payment before starting the project (to secure the project and cover initial development).50% final payment after successful delivery, testing, and client approval.For larger projects, payments can also be broken down into multiple milestones based on progress.
+        - label: How long does a typical project take?
+          content: |
+           Timelines depend heavily on the project's scope and complexity. Smaller projects might take 3-4 weeks, while larger, more involved projects can range from 2 to 4 months. I always provide a detailed timeline estimate after the initial discovery phase.
+        - label: Do you offer retainers or ongoing support?
+          content: |
+           Yes, for clients needing ongoing design support, feature development, or maintenance, I offer monthly retainer options tailored to specific needs. Let's discuss if this is something you're interested in.
+    - title: About Me
+      questions:
+        - label: What do you enjoy most about your work?
+          content: |
+           I love the challenge of solving complex problems through design and technology. It's incredibly rewarding to see people interact with something I've created and find it genuinely useful and easy to navigate. Bridging the gap between user needs and technical possibilities is what truly excites me.
+        - label: What are your hobbies outside of work?
+          content: |
+           When I'm not designing or coding, I enjoy exploring Boston's neighborhoods, trying out new coffee shops, and hiking in the nearby reservations. I'm also passionate about photography and occasionally contribute to open-source projects.
